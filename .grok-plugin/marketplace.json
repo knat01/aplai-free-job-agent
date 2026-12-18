@@ -1,0 +1,25 @@
+{
+  "name": "aplai",
+  "owner": {
+    "name": "APLAI",
+    "url": "https://apl.ai"
+  },
+  "plugins": [
+    {
+      "name": "aplai",
+      "source": "./",
+      "description": "Free job-application skill: hunts direct company ATS boards, tailors verified resumes and cover letters, submits only with explicit approval, and sends Gmail receipts.",
+      "category": "productivity",
+      "homepage": "https://apl.ai",
+      "keywords": [
+        "job-application",
+        "job-search",
+        "resume",
+        "career",
+        "ats",
+        "grok-bot",
+        "grok-build"
+      ]
+    }
+  ]
+}

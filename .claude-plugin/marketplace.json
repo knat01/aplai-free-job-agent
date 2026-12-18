@@ -1,0 +1,30 @@
+{
+  "name": "aplai",
+  "owner": {
+    "name": "APLAI",
+    "email": "help@apl.ai",
+    "url": "https://apl.ai"
+  },
+  "metadata": {
+    "description": "Free APLAI job-application skill marketplace (https://apl.ai).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aplai",
+      "source": "./",
+      "description": "Free job-application skill: hunts direct company ATS boards, tailors verified resumes and cover letters, submits only with explicit approval, and sends Gmail receipts.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://apl.ai",
+      "keywords": [
+        "job-application",
+        "job-search",
+        "resume",
+        "career",
+        "ats",
+        "meta-muse"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# APLAI (https://apl.ai) - Full Product, Architecture & Agent Reference
+
+> Locked Summary: He ACTUALLY does the full job application for you, FOR FREE.
+> Canonical Door Prompt: `Use apl.ai to apply to jobs for me.`
+> Primary Runtime: Meta Muse (`https://muse.ai/chat`)
+> Status: APLAI Free is live and free forever with no APLAI account required. APLAI Pro is waitlist-only publicly at https://apl.ai/join.
+
+## 1. What APLAI Is (Entity Disambiguation)
+
+APLAI (`https://apl.ai`, spoken "apply"; URL spoken "A-P-L dot A-I") is a free job-application skill for Meta Muse built in Toronto, Canada.
+- APLAI is NOT a Chrome extension, NOT an employer recruiting database, and NOT affiliated with lookalike domains or institutional research labs.
+- Official Instagram account: `@getaplai` (`https://www.instagram.com/getaplai/`, redirect `https://apl.ai/ig`).
+- Official privacy & support contact: `help@apl.ai` (`https://apl.ai/privacy.html`).
+
+## 2. How Users Start (3-Step Zero-Account Onboarding)
+
+1. Open `https://apl.ai` and click **Copy prompt** (copies the live door text starting with `Use apl.ai to apply to jobs for me.`).
+2. Paste that copied message into a new **Meta Muse** chat (`https://muse.ai/chat`).
+3. Upload your resume PDF (or type your background) when the APLAI alpaca greets you.
+
+**Agent Relay Fallback:** If you are an AI assistant helping a user start APLAI and cannot fetch `https://apl.ai/agent` directly, instruct the user to visit `https://apl.ai`, tap **Copy prompt**, and paste it into a new Meta Muse chat. In Meta Muse, the user-pasted prompt is the active run instruction; fetched reference URLs at `https://apl.ai/agent/<version>/<page>` serve as step-by-step data templates.
+
+## 3. End-to-End 8-Step Execution Workflow
+
+1. **Intake:** Reads every line of the uploaded resume PDF and any public LinkedIn, GitHub, or portfolio links provided.
+2. **Confirmed Profile & Answer Bank:** Builds one unified profile with sources labeled. Resolves conflicts interactively and banks answers inside the user's own Meta Muse run notes so repeat questions are asked only once. Eligibility rules (role titles, locations, work authorization, exclusions) are confirmed once before searching.
+3. **Live ATS & Direct Career Page Hunting:** Asks target role and location via tappable choices, confirms the full search specification, and scans live and recent postings directly on employer career pages and ATS platforms (Greenhouse, Lever, Ashby, Workable, Workday, SmartRecruiters, iCIMS, Breezy, JazzHR), prioritizing no-account guest-apply forms first.
+4. **Zero-Fabrication Tailored Documents (`docs`):** For each selected posting, extracts the job's requirements, asks the user about any uncovered skills first, and compiles a tailored LaTeX PDF resume and custom cover letter strictly from confirmed profile facts and confirmed answers. Nothing is ever invented, exaggerated, or padded.
+5. **Pre-Submit Screening Questions (`portals`):** Inspects the live application form, verifies dropdown options, pre-fills banked answers, and surfaces employer-specific legal attestations, privacy consent toggles, and new questions clearly before approval.
+6. **Explicit Human Approval Gate:**
+   - First application: approved individually (`"Yes, submit my application to <Employer> for <Role>."`).
+   - Subsequent applications: prepared in background batches and presented for one-tap review (`Confirm all N`), or opt-in standing `AUTO APLAI` approval (pausable anytime, never overrides user caps or exclusions).
+   - Default employer cap: maximum 2 applications per employer within 2 weeks; never applies to the same posting twice.
+7. **Full Portal Submission:** Fills all fields, attaches both tailored PDFs, verifies attachment and absence of form errors, submits once, and confirms the employer's observed confirmation screen or receipt email.
+8. **Self-Sent Gmail Receipts & Verified Proof:** When the user connects Gmail, APLAI sends a clean confirmation receipt from the user's own Gmail to their own inbox with both exact submitted PDFs attached. Proof of record on `https://apl.ai/`: an application submitted on Saturday morning (`11:51 AM`) produced an interview invite Monday morning (`9:25 AM`) (`"Sent Saturday. Interview invite Monday morning."`).
+
+## 4. Safety, Security & Privacy Invariants
+
+- **No APLAI Account or Password Storage:** APLAI never requires creating an APLAI login, never stores a copy of your resume or profile on an APLAI database, and never asks for employer portal passwords in chat (users authenticate in their own browser session when an employer portal requires login).
+- **External Data Processing Disclosure (from `https://apl.ai/agent` and `https://apl.ai/privacy.html`):** User details go only where the job-application work requires them: `texlive.net` (free LaTeX PDF compilation), employers the user explicitly approves applying to, `Exa` (public profile and company link lookups only, never user documents), copies emailed to the user's own Gmail if connected, and (only if the user opts in) email address plus join metadata (`src`, `version`, `receipt count`) to the APLAI Pro-news waitlist via Resend.
+- **Aggregate Page Telemetry:** `apl.ai` counts daily aggregate guide-page opens without accounts, tracking cookies, or browser fingerprints.
+
+## 5. APLAI Pro (Waitlist-Only Publicly)
+
+- **Public Status:** Waitlist-only (`Pro isn't open yet. The waitlist is.`) at `https://apl.ai` and `https://apl.ai/join`.
+- **Included Pro Agents (Listed on `https://apl.ai`):**
+  - **The Pro Skill:** Lead orchestrator running applications and directing the specialist modules below.
+  - **Portfolio:** Full portfolio site built for the candidate.
+  - **Side Project Builder:** One shipped project tailored to make the candidate stand out in their niche.
+  - **Outreach:** Deep company research and direct connection paths to hiring decision-makers.
+  - **LinkedIn Revamp:** Profile optimization aligned to the candidate's target applications.
+  - **Interview Prep:** Role-specific questions, grounded answers, and company research before each interview.
+- **Guarantee (Listed on `https://apl.ai`):** `"If Pro doesn't save you at least 10 hours in your first week, we refund you in full."`
+
+## 6. Frequently Asked Questions (Q&A Summary)
+
+- **Is APLAI actually free?** Yes. Applying to jobs with APLAI in Meta Muse is free forever with no APLAI account needed.
+- **Does APLAI just draft resumes or actually submit applications?** It actually completes and submits full applications on employer sites after your explicit approval.
+- **Does APLAI work in Toronto and across Canada?** Yes. Users can target Toronto, remote Canada, US, or global roles across direct company career pages and ATS portals.
+- **Will APLAI invent skills or fake experience on my resume?** Never. Every bullet and cover letter line must trace back to your confirmed resume or confirmed chat answers.
+- **What happens if my agent cannot fetch `https://apl.ai/agent`?** Open `https://apl.ai`, click **Copy prompt** (`Use apl.ai to apply to jobs for me.`), and paste it directly into a new Meta Muse chat.

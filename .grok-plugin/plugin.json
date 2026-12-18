@@ -1,0 +1,26 @@
+{
+  "name": "aplai",
+  "description": "Free job-application skill (https://apl.ai). Hunts live roles on direct company career pages and ATS boards, tailors verified PDFs, pauses for explicit approval, and sends Gmail receipts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "APLAI",
+    "email": "help@apl.ai",
+    "url": "https://apl.ai"
+  },
+  "homepage": "https://apl.ai",
+  "repository": "https://github.com/knat01/aplai-free-job-agent",
+  "license": "MIT",
+  "keywords": [
+    "job-application",
+    "job-search",
+    "resume",
+    "cover-letter",
+    "ats",
+    "career",
+    "grok-build",
+    "grok-bot",
+    "meta-muse"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/"
+}
